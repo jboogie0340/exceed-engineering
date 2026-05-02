@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exceed Engineering LLC | Civil & Structural Engineering | Wills Point, TX</title>
+<style>
+  :root { --navy: #0f2744; --blue: #1d6fa4; --silver: #64748b; --gray: #4b5563; --light: #f0f4f8; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; }
+  nav { background: var(--navy); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+  .logo { color: #fff; font-size: 1.3rem; font-weight: 900; letter-spacing: 1px; }
+  .logo span { color: var(--blue); }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav a { color: #99aab5; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+  nav a:hover { color: var(--blue); }
+  .ncta { background: var(--blue); color: #fff !important; padding: 0.45rem 1.2rem; border-radius: 4px; }
+  .hero { background: linear-gradient(155deg, #060e1c 0%, var(--navy) 60%, #0d2035 100%); color: #fff; padding: 6rem 2rem 5rem; text-align: center; }
+  .hero-tag { display: inline-block; background: rgba(29,111,164,0.15); border: 1px solid var(--blue); color: #7dd3fc; padding: 0.35rem 1.1rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 1.5rem; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; line-height: 1.15; margin-bottom: 1.2rem; }
+  .hero h1 span { color: var(--blue); }
+  .hero p { color: #8fa8bb; font-size: 1.1rem; max-width: 620px; margin: 0 auto 2.5rem; line-height: 1.75; }
+  .hbtns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-b { background: var(--blue); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 700; text-decoration: none; }
+  .btn-ol { border: 2px solid rgba(255,255,255,0.2); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 600; text-decoration: none; }
+  .stats { background: var(--blue); display: flex; justify-content: center; gap: 4rem; padding: 1.5rem; flex-wrap: wrap; color: #fff; }
+  .stat-n { font-size: 1.7rem; font-weight: 900; text-align: center; }
+  .stat-l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.88; text-align: center; }
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .stag { color: var(--blue); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.4rem; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 900; color: var(--navy); margin-bottom: 0.8rem; }
+  .sub { color: var(--gray); line-height: 1.7; margin-bottom: 3rem; max-width: 600px; }
+  .sbg { background: var(--light); }
+  .sg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; }
+  .sc { background: #fff; border-radius: 10px; padding: 2rem; border-top: 4px solid var(--blue); box-shadow: 0 2px 14px rgba(0,0,0,0.06); }
+  .sc-icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
+  .sc h3 { color: var(--navy); font-size: 1.05rem; margin-bottom: 0.5rem; }
+  .sc p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+  .form-bg { background: #fff; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .fi p { color: var(--gray); line-height: 1.7; margin-top: 1rem; }
+  .fi-facts { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+  .fi-fact { color: var(--gray); font-size: 0.92rem; display: flex; gap: 0.6rem; }
+  .fi-fact::before { content: '→'; color: var(--blue); font-weight: 700; flex-shrink: 0; }
+  form { background: var(--light); border-radius: 12px; padding: 2.5rem; }
+  form h3 { color: var(--navy); margin-bottom: 1.5rem; }
+  .fg { margin-bottom: 1rem; }
+  .fg label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.35rem; }
+  .fg input, .fg select, .fg textarea { width: 100%; border: 1.5px solid #cdd; border-radius: 6px; padding: 0.7rem 0.9rem; font-size: 0.95rem; background: #fff; outline: none; transition: border-color 0.2s; }
+  .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--blue); }
+  .fg textarea { height: 85px; resize: vertical; }
+  form button { width: 100%; background: var(--blue); color: #fff; border: none; padding: 0.95rem; border-radius: 6px; font-size: 1rem; font-weight: 700; cursor: pointer; }
+  footer { background: #04080f; color: #5a7080; padding: 2.5rem 2rem; text-align: center; font-size: 0.85rem; }
+  footer strong { color: #7dd3fc; }
+  @media(max-width:768px){ nav ul{display:none;} .form-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">EXCEED <span>ENGINEERING</span></div>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="ncta">Contact Us</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-tag">Civil & Structural Engineering — Wills Point, TX</div>
+  <h1>Engineering That<br><span>Exceeds Expectations.</span></h1>
+  <p>Exceed Engineering LLC is a civil and structural engineering firm based in Wills Point, TX, serving clients across East Texas and the DFW region. With $5M–10M in annual revenue, we deliver precision engineering solutions for infrastructure and development projects.</p>
+  <div class="hbtns">
+    <a href="#contact" class="btn-b">Request Consultation</a>
+    <a href="#services" class="btn-ol">Our Services</a>
+  </div>
+</section>
+
+<div class="stats">
+  <div><div class="stat-n">$5M–10M</div><div class="stat-l">Annual Revenue</div></div>
+  <div><div class="stat-n">Wills Point</div><div class="stat-l">TX Based</div></div>
+  <div><div class="stat-n">Civil & Structural</div><div class="stat-l">Engineering</div></div>
+  <div><div class="stat-n">TX PE</div><div class="stat-l">Licensed</div></div>
+</div>
+
+<section class="sbg" id="services">
+  <div class="container">
+    <div class="stag">Engineering Services</div>
+    <h2>Civil & Structural Engineering Solutions</h2>
+    <p class="sub">Exceed Engineering delivers accurate, efficient engineering solutions across civil and structural disciplines for public and private sector clients.</p>
+    <div class="sg">
+      <div class="sc"><div class="sc-icon">🏗️</div><h3>Structural Engineering</h3><p>Structural analysis and design for commercial buildings, industrial facilities, and infrastructure projects.</p></div>
+      <div class="sc"><div class="sc-icon">🛣️</div><h3>Civil Engineering</h3><p>Civil site design including grading plans, drainage, utility layouts, and permitting for development projects.</p></div>
+      <div class="sc"><div class="sc-icon">📐</div><h3>Project Management</h3><p>Engineering project management ensuring your project is delivered on time, within scope, and on budget.</p></div>
+      <div class="sc"><div class="sc-icon">✅</div><h3>Inspections & Reports</h3><p>Engineering inspections, assessments, and technical reports for construction, insurance, and due diligence.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="form-bg" id="contact">
+  <div class="container">
+    <div class="form-grid">
+      <div class="fi">
+        <div class="stag">Contact Us</div>
+        <h2>Start Your Engineering Project</h2>
+        <p>Contact Exceed Engineering LLC to discuss your civil or structural engineering needs. We're ready to help your project succeed.</p>
+        <div class="fi-facts">
+          <div class="fi-fact">Headquarters: Wills Point, Texas</div>
+          <div class="fi-fact">Serving East Texas and DFW</div>
+          <div class="fi-fact">Texas Professional Engineers (PE)</div>
+          <div class="fi-fact">Civil and structural disciplines</div>
+        </div>
+      </div>
+      <form onsubmit="handleSubmit(event)">
+        <h3>Request a Consultation</h3>
+        <div class="fg"><label>Name</label><input type="text" placeholder="Your full name" required></div>
+        <div class="fg"><label>Company</label><input type="text" placeholder="Your company"></div>
+        <div class="fg"><label>Phone</label><input type="tel" placeholder="(903) 555-0100" required></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@company.com"></div>
+        <div class="fg"><label>Engineering Need</label>
+          <select>
+            <option>Structural Engineering</option>
+            <option>Civil Site Engineering</option>
+            <option>Project Management</option>
+            <option>Inspection / Assessment</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="fg"><label>Project Details</label><textarea placeholder="Project type, location, scope..."></textarea></div>
+        <button type="submit">Request Consultation →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>EXCEED ENGINEERING LLC</strong><br>
+  Wills Point, Texas &nbsp;|&nbsp; Civil & Structural Engineering<br><br>
+  <span style="opacity:0.4">© 2026 Exceed Engineering LLC. All rights reserved.</span>
+</footer>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = '✓ Request Sent!';
+  btn.style.background = '#155e8a';
+  btn.disabled = true;
+}
+</script>
+</body>
+</html>
